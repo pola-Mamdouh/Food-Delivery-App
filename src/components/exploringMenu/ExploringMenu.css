@@ -1,0 +1,20 @@
+.exploring-menu  .active {
+    border: 3px solid tomato;
+    border-radius: 50%;
+    
+}
+.exploring-menu .category-items::-webkit-scrollbar {
+    height: 8px;
+}
+.exploring-menu .category-items::-webkit-scrollbar-track {
+    background: #f0f0f0; 
+    border-radius: 10px;
+}
+.exploring-menu .category-items::-webkit-scrollbar-thumb {
+
+    background: tomato;
+    border-radius: 10px; 
+}
+.exploring-menu .category-items::-webkit-scrollbar-thumb:hover {
+    background: #9d2828; 
+}

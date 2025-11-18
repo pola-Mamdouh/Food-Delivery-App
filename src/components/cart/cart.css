@@ -1,0 +1,16 @@
+.cart table th, 
+.cart table td {
+    padding: 5px;
+}
+.cart table td {
+    text-align: center;
+}
+.cart table tr:not(:last-child) td {
+    border-bottom: 1px solid #d1d5dc ;
+}
+
+.cart table th {
+    border-bottom: 1px solid rgb(175, 175, 175) ;
+    color: #525252;
+    text-transform: capitalize;
+}

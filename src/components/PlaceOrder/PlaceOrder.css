@@ -1,0 +1,19 @@
+.PlaceOrder form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.PlaceOrder input{
+    width: 100%;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+.PlaceOrder form div {
+    display: flex;
+    gap: 5px;
+}
+.PlaceOrder form div input {
+    width: 50%;
+
+}

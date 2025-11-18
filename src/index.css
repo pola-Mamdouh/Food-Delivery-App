@@ -1,0 +1,54 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+@import "tailwindcss";
+.container {
+  width: min(90%, 1200px);
+  margin: auto;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  animation: fadeIn 2s;
+}
+@media (max-width: 992px) {
+  section {
+    padding-bottom: 30px;
+    padding-top: 30px;
+  }
+}
+/* @media ((min-width: 400px) and (max-width: 590px)) {
+  section.tpDishes .content{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+} */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
